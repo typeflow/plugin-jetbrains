@@ -1,5 +1,5 @@
 <idea-plugin>
-    <id>fr.typeflow.idea</id>
+    <id>com.github.typeflow.jetbrains</id>
     <name>Typeflow</name>
     <vendor url="https://github.com/typeflow/plugin-jetbrains">Thomas Farineau</vendor>
     <description><![CDATA[

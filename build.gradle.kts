@@ -4,7 +4,7 @@ plugins {
     id("org.jetbrains.intellij.platform") version "2.11.0"
 }
 
-group = "fr.typeflow"
+group = "com.github.typeflow"
 version = "0.0.1"
 
 repositories {
