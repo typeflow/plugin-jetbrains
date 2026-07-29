@@ -1,4 +1,4 @@
-package fr.thomasfarineau.typeflow.idea
+package fr.typeflow.idea
 
 import com.intellij.lexer.LexerBase
 import com.intellij.psi.TokenType

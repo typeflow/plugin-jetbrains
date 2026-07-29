@@ -1,4 +1,4 @@
-package fr.thomasfarineau.typeflow.idea
+package fr.typeflow.idea
 
 import com.intellij.extapi.psi.PsiFileBase
 import com.intellij.openapi.fileTypes.FileType

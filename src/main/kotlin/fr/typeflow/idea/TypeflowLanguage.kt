@@ -1,4 +1,4 @@
-package fr.thomasfarineau.typeflow.idea
+package fr.typeflow.idea
 
 import com.intellij.lang.Language
 

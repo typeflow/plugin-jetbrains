@@ -1,7 +1,7 @@
 <idea-plugin>
-    <id>fr.thomasfarineau.typeflow.idea</id>
+    <id>fr.typeflow.idea</id>
     <name>Typeflow</name>
-    <vendor url="https://github.com/thomasfarineau/typeflow">Thomas Farineau</vendor>
+    <vendor url="https://github.com/typeflow/plugin-jetbrains">Thomas Farineau</vendor>
     <description><![CDATA[
         Syntax highlighting and inline diagnostics for <code>.typeflow</code> mapping files.
         <p>Diagnostics run the <code>typeflow</code> CLI (<code>typeflow check --json</code>) from
@@ -16,22 +16,22 @@
     <extensions defaultExtensionNs="com.intellij">
         <fileType
             name="Typeflow"
-            implementationClass="fr.thomasfarineau.typeflow.idea.TypeflowFileType"
+            implementationClass="fr.typeflow.idea.TypeflowFileType"
             fieldName="INSTANCE"
             language="Typeflow"
             extensions="typeflow"/>
         <lang.syntaxHighlighterFactory
             language="Typeflow"
-            implementationClass="fr.thomasfarineau.typeflow.idea.TypeflowSyntaxHighlighterFactory"/>
+            implementationClass="fr.typeflow.idea.TypeflowSyntaxHighlighterFactory"/>
         <lang.parserDefinition
             language="Typeflow"
-            implementationClass="fr.thomasfarineau.typeflow.idea.TypeflowParserDefinition"/>
-        <colorSettingsPage implementation="fr.thomasfarineau.typeflow.idea.TypeflowColorSettingsPage"/>
+            implementationClass="fr.typeflow.idea.TypeflowParserDefinition"/>
+        <colorSettingsPage implementation="fr.typeflow.idea.TypeflowColorSettingsPage"/>
         <externalAnnotator
             language="Typeflow"
-            implementationClass="fr.thomasfarineau.typeflow.idea.TypeflowExternalAnnotator"/>
+            implementationClass="fr.typeflow.idea.TypeflowExternalAnnotator"/>
         <completion.contributor
             language="Typeflow"
-            implementationClass="fr.thomasfarineau.typeflow.idea.TypeflowCompletionContributor"/>
+            implementationClass="fr.typeflow.idea.TypeflowCompletionContributor"/>
     </extensions>
 </idea-plugin>

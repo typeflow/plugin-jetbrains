@@ -1,4 +1,4 @@
-package fr.thomasfarineau.typeflow.idea
+package fr.typeflow.idea
 
 import com.intellij.openapi.fileTypes.LanguageFileType
 import javax.swing.Icon
