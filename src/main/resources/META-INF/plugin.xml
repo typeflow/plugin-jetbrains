@@ -16,22 +16,22 @@
     <extensions defaultExtensionNs="com.intellij">
         <fileType
             name="Typeflow"
-            implementationClass="fr.typeflow.idea.TypeflowFileType"
+            implementationClass="com.github.typeflow.idea.TypeflowFileType"
             fieldName="INSTANCE"
             language="Typeflow"
             extensions="typeflow"/>
         <lang.syntaxHighlighterFactory
             language="Typeflow"
-            implementationClass="fr.typeflow.idea.TypeflowSyntaxHighlighterFactory"/>
+            implementationClass="com.github.typeflow.idea.TypeflowSyntaxHighlighterFactory"/>
         <lang.parserDefinition
             language="Typeflow"
-            implementationClass="fr.typeflow.idea.TypeflowParserDefinition"/>
-        <colorSettingsPage implementation="fr.typeflow.idea.TypeflowColorSettingsPage"/>
+            implementationClass="com.github.typeflow.idea.TypeflowParserDefinition"/>
+        <colorSettingsPage implementation="com.github.typeflow.idea.TypeflowColorSettingsPage"/>
         <externalAnnotator
             language="Typeflow"
-            implementationClass="fr.typeflow.idea.TypeflowExternalAnnotator"/>
+            implementationClass="com.github.typeflow.idea.TypeflowExternalAnnotator"/>
         <completion.contributor
             language="Typeflow"
-            implementationClass="fr.typeflow.idea.TypeflowCompletionContributor"/>
+            implementationClass="com.github.typeflow.idea.TypeflowCompletionContributor"/>
     </extensions>
 </idea-plugin>

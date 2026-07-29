@@ -1,4 +1,4 @@
-package fr.typeflow.idea
+package com.github.typeflow.idea
 
 import com.google.gson.JsonArray
 import com.google.gson.JsonObject

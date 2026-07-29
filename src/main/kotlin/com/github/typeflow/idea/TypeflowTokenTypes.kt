@@ -1,8 +1,8 @@
-package fr.typeflow.idea
+package com.github.typeflow.idea
 
 import com.intellij.psi.tree.IElementType
 
-class TypeflowTokenType(debugName: String) : IElementType(debugName, TypeflowLanguage)
+class TypeflowTokenType(debugName: String) : com.intellij.psi.tree.IElementType(debugName, TypeflowLanguage)
 
 /**
  * Mirrors the token model of `src/parser/lexer.ts` (ident/number/string/punct/comment),

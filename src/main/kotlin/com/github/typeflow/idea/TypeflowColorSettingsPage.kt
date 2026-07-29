@@ -1,4 +1,4 @@
-package fr.typeflow.idea
+package com.github.typeflow.idea
 
 import com.intellij.openapi.editor.colors.TextAttributesKey
 import com.intellij.openapi.fileTypes.SyntaxHighlighter

@@ -1,4 +1,4 @@
-package fr.typeflow.idea
+package com.github.typeflow.idea
 
 import com.intellij.lang.annotation.AnnotationHolder
 import com.intellij.lang.annotation.ExternalAnnotator
@@ -20,7 +20,7 @@ import com.intellij.psi.PsiFile
  * `npm i @thomasfarineau/typeflow` locally with `npx`/`bunx` on PATH, or a
  * global install) — not bundled with this plugin.
  */
-class TypeflowExternalAnnotator : ExternalAnnotator<PsiFile, List<TypeflowDiagnostic>>() {
+class TypeflowExternalAnnotator : com.intellij.lang.annotation.ExternalAnnotator<PsiFile, List<TypeflowDiagnostic>>() {
     override fun collectInformation(file: PsiFile): PsiFile = file
 
     override fun doAnnotate(file: PsiFile): List<TypeflowDiagnostic> =

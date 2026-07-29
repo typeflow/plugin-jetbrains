@@ -1,4 +1,4 @@
-package fr.typeflow.idea
+package com.github.typeflow.idea
 
 import com.intellij.lexer.Lexer
 import com.intellij.openapi.editor.DefaultLanguageHighlighterColors as Default
@@ -8,7 +8,7 @@ import com.intellij.openapi.editor.colors.TextAttributesKey.createTextAttributes
 import com.intellij.openapi.fileTypes.SyntaxHighlighterBase
 import com.intellij.psi.tree.IElementType
 
-class TypeflowSyntaxHighlighter : SyntaxHighlighterBase() {
+class TypeflowSyntaxHighlighter : com.intellij.openapi.fileTypes.SyntaxHighlighterBase() {
     override fun getHighlightingLexer(): Lexer = TypeflowLexer()
 
     override fun getTokenHighlights(tokenType: IElementType?): Array<TextAttributesKey> =

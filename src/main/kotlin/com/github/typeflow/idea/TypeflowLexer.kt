@@ -1,4 +1,4 @@
-package fr.typeflow.idea
+package com.github.typeflow.idea
 
 import com.intellij.lexer.LexerBase
 import com.intellij.psi.TokenType
@@ -10,7 +10,7 @@ import com.intellij.psi.tree.IElementType
  * `\n`/`\t`/`\r`/`\\`/`"`/`'` escapes, multi- and single-char punctuation).
  * For syntax highlighting only — not full error recovery, no diagnostics.
  */
-class TypeflowLexer : LexerBase() {
+class TypeflowLexer : com.intellij.lexer.LexerBase() {
     private lateinit var buffer: CharSequence
     private var endOffset = 0
     private var tokenStart = 0
