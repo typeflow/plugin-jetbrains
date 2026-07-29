@@ -1,0 +1,73 @@
+version: 2
+
+updates:
+  # Dépendances Gradle / Kotlin
+  - package-ecosystem: 'gradle'
+    directory: '/'
+
+    schedule:
+      interval: 'weekly'
+      day: 'monday'
+      time: '07:00'
+      timezone: 'Europe/Paris'
+
+    # Évite l'accumulation de PR
+    open-pull-requests-limit: 5
+
+    labels:
+      - 'dependencies'
+      - 'automated'
+
+    commit-message:
+      prefix: 'chore'
+      include: 'scope'
+
+    # Attend avant de proposer les versions récemment publiées.
+    # Ne s'applique pas aux mises à jour de sécurité.
+    cooldown:
+      default-days: 3
+      semver-major-days: 14
+      semver-minor-days: 5
+      semver-patch-days: 2
+
+    groups: # Une seule PR pour les mises à jour peu risquées
+      minor-patch:
+        applies-to: 'version-updates'
+        patterns:
+          - '*'
+        update-types:
+          - 'minor'
+          - 'patch'
+
+  # Actions utilisées dans .github/workflows
+  - package-ecosystem: 'github-actions'
+    directory: '/'
+
+    schedule:
+      interval: 'weekly'
+      day: 'monday'
+      time: '07:30'
+      timezone: 'Europe/Paris'
+
+    open-pull-requests-limit: 3
+
+    labels:
+      - 'dependencies'
+      - 'github-actions'
+      - 'automated'
+
+    commit-message:
+      prefix: 'ci'
+      include: 'scope'
+
+    cooldown:
+      default-days: 3
+
+    groups:
+      github-actions-minor-patch:
+        applies-to: 'version-updates'
+        patterns:
+          - '*'
+        update-types:
+          - 'minor'
+          - 'patch'
