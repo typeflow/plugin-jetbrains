@@ -21,7 +21,7 @@ jobs:
     env:
       PUBLISH_TOKEN: ${{ secrets.JETBRAINS_PRIVATE_KEY }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Verify release secrets are configured
         run: |
           if [ -z "$PUBLISH_TOKEN" ]; then
